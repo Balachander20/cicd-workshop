@@ -1,0 +1,12 @@
+@'
+target/
+*.class
+*.log
+*.iml
+.idea/
+*.jar
+*.war
+*.ear
+.DS_Store
+.env
+'@ | Out-File -Encoding utf8 ".gitignore"
